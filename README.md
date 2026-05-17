@@ -6,8 +6,8 @@ This repository contains my solutions for questions 1-100 of [Project Euler](htt
 
 My username on [Project Euler](https://projecteuler.net/) is `Polycarbohydrate`.
 ## My Statistics
-**Last updated:** *08/24/2025* (MM/DD/YYYY)
+**Last updated:** *05/17/2026* (MM/DD/YYYY)
 
-**Number of completed problems:** *100*
+**Number of completed problems:** *105*
 
-<img width="360" height="470" alt="temp0" src="https://github.com/user-attachments/assets/7c105137-d5b0-43f8-b964-a2192685b30b" />
+<img width="360" height="470" alt="image" src="https://github.com/user-attachments/assets/b8658cb0-7633-4c4d-95e3-aa65c11f144d" />
